@@ -113,11 +113,11 @@
   ],
   "projects": [
     {
-      "title": "Development of a Deep Learning–Based Automated Organ Measurement System and Reference Values for Pediatric Ultrasound in Korean Children",
+      "title": "Development of Deep Learning-Based Automated Organ Measurement System and Reference Standards for Ultrasonography in Korean Children",
       "sponsor": "National Research Foundation of Korea (NRF)",
       "period": "Mar 2026 – Feb 2029",
       "role": "Co-Investigator",
-      "detail": "Basic Research Program (Individual) / Excellent Young Researcher Program (Type A)"
+      "detail": "Individual Basic Research Program / Young Researcher Program"
     }
   ],
   "awards": [
@@ -167,7 +167,7 @@
     },
     {
       "title": "Pediatric CT",
-      "venue": "KSER (Korean Society of Emergency Radiology) Autumn Meeting, Refresher Course",
+      "venue": "KSER (Korean Society of Emergency Radiology) Fall Meeting, CME course",
       "year": "Nov 2026",
       "type": "Lecture"
     },
