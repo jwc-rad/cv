@@ -422,15 +422,19 @@ def build_page(profile: dict[str, Any], cv: dict[str, Any], orcid: dict[str, Any
         if cv.get("licenses")
         else ""
     )
-    presentations_panel = (
-        f'<div class="panel" style="margin-top: 36px"><h3 class="card-title">{e(labels["presentations"])}</h3>{presentation_list(cv["presentations"])}</div>'
+    presentations_nav = f'<a href="#presentations">{e(labels["nav_presentations"])}</a>\n' if cv.get("presentations") else ""
+    presentations_section = (
+        f"""<section id="presentations" class="section">
+      <div class="section-heading"><div><p class="section-kicker">Presentation</p><h2>{e(labels['presentations'])}</h2></div></div>
+      <div class="panel"><h3 class="card-title">{e(labels['presentations'])}</h3>{presentation_list(cv['presentations'])}</div>
+    </section>"""
         if cv.get("presentations")
         else ""
     )
     research_nav = f'<a href="#research">{e(labels["nav_research"])}</a>\n' if cv.get("projects") else ""
     research_section = (
         f"""<section id="research" class="section">
-      <div class="section-heading"><div><p class="section-kicker">Research</p><h2>{e(labels['research'])}</h2></div></div>
+      <div class="section-heading"><div><p class="section-kicker">Grant</p><h2>{e(labels['research'])}</h2></div></div>
       <div class="panel"><h3 class="card-title">{e(labels['research'])}</h3>{project_list(cv['projects'])}</div>
     </section>"""
         if cv.get("projects")
@@ -491,7 +495,7 @@ def build_page(profile: dict[str, Any], cv: dict[str, Any], orcid: dict[str, Any
           <a href="#about">{e(labels['nav_about'])}</a>
           <a href="#experience">{e(labels['nav_experience'])}</a>
           <a href="#publications">{e(labels['nav_publications'])}</a>
-          {research_nav}          <a href="#awards">{e(labels['nav_awards'])}</a>
+          {presentations_nav}          {research_nav}          <a href="#awards">{e(labels['nav_awards'])}</a>
         </nav>
         <div class="header-actions">
           <a class="header-link language-link" href="{language_href}" hreflang="{'en' if is_ko else 'ko'}">{e(labels['language'])}</a>
@@ -540,19 +544,20 @@ def build_page(profile: dict[str, Any], cv: dict[str, Any], orcid: dict[str, Any
 
     <section id="publications" class="section">
       <div class="section-heading">
-        <div><p class="section-kicker">ORCID · {e(profile['orcid_id'])}</p><h2>{e(labels['publications'])}</h2></div>
+        <div><p class="section-kicker">Publication</p><h2>{e(labels['publications'])}</h2></div>
         <p>{publications_total} · {e(labels['publications_note'])}</p>
       </div>
       <div class="publication-head"><span class="sync-note">{e(labels['last_synced'])}: {e(sync_date)}</span></div>
       {publications_markup}
     </section>
 
+    {presentations_section}
+
     {research_section}
 
     <section id="awards" class="section">
       <div class="section-heading"><div><p class="section-kicker">Recognition</p><h2>{e(labels['awards'])}</h2></div></div>
       <div class="panel"><h3 class="card-title">{e(labels['awards'])}</h3>{award_list(cv.get('awards', []))}</div>
-      {presentations_panel}
     </section>
       </div>
     </div>
