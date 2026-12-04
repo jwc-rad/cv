@@ -111,7 +111,15 @@
       "period": "2016.01 – 현재"
     }
   ],
-  "projects": [],
+  "projects": [
+    {
+      "title": "딥러닝을 이용한 한국 소아 초음파 장기 자동 측정 시스템 및 표준치 개발",
+      "sponsor": "한국연구재단",
+      "period": "2026.03.01 – 2029.02.28",
+      "role": "참여연구자",
+      "detail": "개인기초연구 / 우수연구-신진연구(유형A)"
+    }
+  ],
   "awards": [
     {
       "title": "2026 KSUM Young Investigator Award Grand Prix",

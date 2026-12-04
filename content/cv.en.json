@@ -111,8 +111,22 @@
       "period": "Jan 2016 – Present"
     }
   ],
-  "projects": [],
+  "projects": [
+    {
+      "title": "Development of a Deep Learning–Based Automated Organ Measurement System and Reference Values for Pediatric Ultrasound in Korean Children",
+      "sponsor": "National Research Foundation of Korea (NRF)",
+      "period": "Mar 2026 – Feb 2029",
+      "role": "Co-Investigator",
+      "detail": "Basic Research Program (Individual) / Excellent Young Researcher Program (Type A)"
+    }
+  ],
   "awards": [
+    {
+      "title": "2026 KSUM Young Investigator Award — Grand Prix",
+      "organization": "Korean Society of Ultrasound in Medicine",
+      "date": "Apr 2026",
+      "detail": ""
+    },
     {
       "title": "FeTA Challenge 2024 — 1st place, Biometry",
       "organization": "MICCAI / University of Zurich",
@@ -144,5 +158,48 @@
       "detail": ""
     }
   ],
-  "presentations": []
+  "presentations": [
+    {
+      "title": "Pediatric GU Emergencies",
+      "venue": "Pediatric Diagnostic Imaging CME Course",
+      "year": "Nov 2026",
+      "type": "Lecture"
+    },
+    {
+      "title": "Pediatric CT",
+      "venue": "KSER (Korean Society of Emergency Radiology) Autumn Meeting, Refresher Course",
+      "year": "Nov 2026",
+      "type": "Lecture"
+    },
+    {
+      "title": "Pediatric Musculoskeletal US-Guided Procedures",
+      "venue": "KSUM (Korean Society of Ultrasound in Medicine) 2026",
+      "year": "May 2026",
+      "type": "Lecture"
+    },
+    {
+      "title": "Artificial Intelligence–Driven B-Mode Ultrasound Assessment of Pediatric Hepatic Steatosis: A Prospective Validation Study",
+      "venue": "KSUM (Korean Society of Ultrasound in Medicine) 2026",
+      "year": "May 2026",
+      "type": "Oral"
+    },
+    {
+      "title": "Deep Learning–based Bone Mineral Density Prediction Using Pediatric Chest Radiographs: A Multicenter Feasibility Study",
+      "venue": "2026 Spring Meeting of the Korean Society of Pediatric Radiology",
+      "year": "Apr 2026",
+      "type": "Oral"
+    },
+    {
+      "title": "Pediatric Liver US",
+      "venue": "2026 SNUH Pediatric Diagnostic Imaging CME Course",
+      "year": "Apr 2026",
+      "type": "Lecture"
+    },
+    {
+      "title": "Deep Learning-Based Approach for Predicting Bone Mineral Density in Children using Chest Radiographs",
+      "venue": "SPR (Society for Pediatric Radiology) 2025",
+      "year": "Apr 2025",
+      "type": "Oral"
+    }
+  ]
 }
